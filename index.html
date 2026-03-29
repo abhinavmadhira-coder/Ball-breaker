@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Breakout Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="banner">
+    <h1>🧱 Breakout Game</h1>
+  </header>
+
+  <main>
+    <canvas id="gameCanvas" width="480" height="320"></canvas>
+    <p id="score">Score: 0</p>
+    <p id="lives">Lives: 3</p>
+    <button onclick="resetGame()">Restart</button>
+    <button onclick="togglePause()">Pause/Resume</button>
+
+    <h3>Theme:</h3>
+    <select id="theme" onchange="changeTheme()">
+      <option value="classic">Classic</option>
+      <option value="neon">Neon</option>
+      <option value="dark">Dark</option>
+    </select>
+
+    <h2>Leaderboard</h2>
+    <ol id="leaderboard"></ol>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Abhinav's Game Hub</p>
+  </footer>
+</body>
+</html>
